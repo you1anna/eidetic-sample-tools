@@ -1225,9 +1225,9 @@ tqdm==4.70.0 \
     # via
     #   huggingface-hub
     #   transformers
-transformers==5.10.2 \
-    --hash=sha256:8a669db546f82c7c3618cb46ceb0f0afd89292bc70f319c058f8332ec63e268d \
-    --hash=sha256:f9a44b9c8ca9ab1156b467f574d832ea066284299c2fd0ed84641ccb592751fc
+transformers==5.25.0 \
+    --hash=sha256:8ca7a96cc329e5a053c9e770711e73d7bd9d77240ff62049fca6d253965cda52 \
+    --hash=sha256:9120226c6bf170d69abc3029036799bb5d48e552f7127646a529a5c9309812e2
     # via librarytools (library-tools/pyproject.toml)
 typer==0.27.3 \
     --hash=sha256:d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901 \
